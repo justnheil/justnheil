@@ -1,6 +1,6 @@
 # Hello World, I'm Nheil Eduria 👋
 
-🚀 Passionate Developer | 🎓 BS Computer Science Student | 🤖 AI Enthusiast | 🎨 Creative Thinker
+🚀 Software and Mobile Developer | 🎓 BS Computer Science | 🤖 AI Enthusiast | 🎨 Creative Thinker
 
 ---
 
